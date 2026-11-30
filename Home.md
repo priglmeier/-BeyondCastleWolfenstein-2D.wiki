@@ -10,7 +10,7 @@ Earlier this year I ported the original source code of BCW from Assembly to Rust
 This inspired me to create a TI-99/4a port.
 
 **There was a lot of testing required to get this working like the PC or Apple ][ versions of this game:**
-* 32k expansion is required.
+* TI-99/4a port required converting the 8 bit Assembly language source to the TMS9900 ASM
 * Editing sprites so they display properly
 * A ton of performance tweaks and QA testing
 * Getting all the sound effects and speech working well.
