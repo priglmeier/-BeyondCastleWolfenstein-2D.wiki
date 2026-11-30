@@ -19,10 +19,9 @@ This inspired me to create a TI-99/4a port.
 * Alarm animation and sounds.
 * Footsteps sounds and when to disable them for gameplay.
 * Performance tweaks to get the "busy" rooms working with 8+ guards with sprite animations and sounds.
-* The final bunker room: fixing the generals, the speech interval, the bunker door and the bomb placment
+* The final bunker room: fixing the generals, the speech interval, the bunker door and the bomb placement
 * Fixing and testing the BOMB ### timer functions.
 * Fun play testing!
+<img width="1024" height="639" alt="BCW-2D_screenshot_11302026" src="https://github.com/user-attachments/assets/9c716f3c-8b35-476b-a2ad-8515e745777f" />
 
-<img width="1662" height="1234" alt="Screenshot_20261127_133210" src="https://github.com/user-attachments/assets/61159b6a-d7a6-4e91-bb22-f45e82dc2d0b" />
-
-<img width="1665" height="1039" alt="Screenshot_20261127_123306" src="https://github.com/user-attachments/assets/03122690-03e2-46ed-ba3a-5124297bf37e" />
+<img width="1024" height="760" alt="BCW-2D_screenshot2_11302026" src="https://github.com/user-attachments/assets/305aa10d-dc1d-4bc9-8006-638b365ef9f4" />
